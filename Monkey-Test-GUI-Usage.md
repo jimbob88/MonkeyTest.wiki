@@ -8,7 +8,7 @@ For example, the command ```python3 monkeytest.py --mode GUI --size 1024 --write
 
 ![Figure 1.1](https://user-images.githubusercontent.com/9913366/52898565-5d9fe380-31d7-11e9-9dc2-124a67afa8d5.png)
  
-The option to not show progress is available due to a theoretical more accurate time. 
+The option to not show progress is available due to a theoretical more accurate time, due to less function calls (tk.update)
 
 ***
 
