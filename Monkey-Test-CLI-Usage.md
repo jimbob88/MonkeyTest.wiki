@@ -1,7 +1,8 @@
 # Command Line Interface
 ```
 usage: monkeytest.py [-h] [-f FILE] [-s SIZE] [-w WRITE_BLOCK_SIZE]
-                     [-r READ_BLOCK_SIZE] [-j JSON] [-m MODE]
+                     [-r READ_BLOCK_SIZE] [-j JSON] [-m MODE] [-g GRAPH]
+                     [-gf GRAPH_FILE]
 
 Arguments
 
@@ -15,6 +16,11 @@ optional arguments:
                         The block size for reading in bytes (default: 512)
   -j JSON, --json JSON  Output to json file (default: None)
   -m MODE, --mode MODE  Choose either CLI or GUI (default: cli)
+  -g GRAPH, --graph GRAPH
+                        Save a GUI graph into a PNG, Options: Write, Read,
+                        Write+Read, Read+Write, Write/Read (default: None)
+  -gf GRAPH_FILE, --graph-file GRAPH_FILE
+                        Set graph save location (default: /tmp/)
 ```
 Note: parsing these commands when ```--mode GUI``` is selected will make the GUI use these values by default _(except JSON which is selected when program is finished)_
 
