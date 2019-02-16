@@ -1,5 +1,3 @@
-Welcome to the MonkeyTest wiki!
-
 # Command Line Interface
 ```
 usage: monkeytest.py [-h] [-f FILE] [-s SIZE] [-w WRITE_BLOCK_SIZE]
